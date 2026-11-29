@@ -10,26 +10,77 @@
 
 🧠 Data Structures & Algorithms
 
-"DSA" (https://img.shields.io/badge/Data_Structures_&_Algorithms-Advanced-blue?style=for-the-badge)
+📌 DSA Fundamentals
 
-"Arrays" (https://img.shields.io/badge/Arrays-Proficient-success?style=for-the-badge)
-"Strings" (https://img.shields.io/badge/Strings-Proficient-success?style=for-the-badge)
-"Two Pointers" (https://img.shields.io/badge/Two_Pointers-Proficient-success?style=for-the-badge)
-"Sliding Window" (https://img.shields.io/badge/Sliding_Window-Proficient-success?style=for-the-badge)
-"Searching" (https://img.shields.io/badge/Searching-Proficient-success?style=for-the-badge)
-"Sorting" (https://img.shields.io/badge/Sorting-Proficient-success?style=for-the-badge)
-"Linked Lists" (https://img.shields.io/badge/Linked_Lists-Proficient-success?style=for-the-badge)
-"Stacks" (https://img.shields.io/badge/Stacks-Proficient-success?style=for-the-badge)
-"Queues" (https://img.shields.io/badge/Queues-Proficient-success?style=for-the-badge)
-"Hashing" (https://img.shields.io/badge/Hashing-Proficient-success?style=for-the-badge)
-"Recursion" (https://img.shields.io/badge/Recursion-Proficient-success?style=for-the-badge)
-"Trees" (https://img.shields.io/badge/Trees-Advanced-blue?style=for-the-badge)
-"Graphs" (https://img.shields.io/badge/Graphs-Advanced-blue?style=for-the-badge)
-"Greedy" (https://img.shields.io/badge/Greedy-Advanced-blue?style=for-the-badge)
-"Dynamic Programming" (https://img.shields.io/badge/Dynamic_Programming-Advanced-blue?style=for-the-badge)
-"Backtracking" (https://img.shields.io/badge/Backtracking-Advanced-blue?style=for-the-badge)
-"Bit Manipulation" (https://img.shields.io/badge/Bit_Manipulation-Proficient-success?style=for-the-badge)
-"Time Complexity" (https://img.shields.io/badge/Time_&_Space_Complexity-Proficient-success?style=for-the-badge)
+"DSA" (https://img.shields.io/badge/Data_Structures_&_Algorithms-Learning-blue?style=for-the-badge)
+"Time Complexity" (https://img.shields.io/badge/Time_Complexity-Big_O-green?style=for-the-badge)
+"Space Complexity" (https://img.shields.io/badge/Space_Complexity-Big_O-green?style=for-the-badge)
+"Mathematics" (https://img.shields.io/badge/Mathematics-DSA-orange?style=for-the-badge)
+
+📚 Basic Data Structures
+
+"Arrays" (https://img.shields.io/badge/Arrays-DSA-blue?style=for-the-badge)
+"Strings" (https://img.shields.io/badge/Strings-DSA-blue?style=for-the-badge)
+"Matrices" (https://img.shields.io/badge/Matrices-DSA-blue?style=for-the-badge)
+"Linked Lists" (https://img.shields.io/badge/Linked_Lists-DSA-blue?style=for-the-badge)
+"Stacks" (https://img.shields.io/badge/Stacks-DSA-blue?style=for-the-badge)
+"Queues" (https://img.shields.io/badge/Queues-DSA-blue?style=for-the-badge)
+
+🔍 Searching & Sorting
+
+"Linear Search" (https://img.shields.io/badge/Linear_Search-Algorithm-green?style=for-the-badge)
+"Binary Search" (https://img.shields.io/badge/Binary_Search-Algorithm-green?style=for-the-badge)
+"Bubble Sort" (https://img.shields.io/badge/Bubble_Sort-Algorithm-green?style=for-the-badge)
+"Selection Sort" (https://img.shields.io/badge/Selection_Sort-Algorithm-green?style=for-the-badge)
+"Insertion Sort" (https://img.shields.io/badge/Insertion_Sort-Algorithm-green?style=for-the-badge)
+"Merge Sort" (https://img.shields.io/badge/Merge_Sort-Algorithm-green?style=for-the-badge)
+"Quick Sort" (https://img.shields.io/badge/Quick_Sort-Algorithm-green?style=for-the-badge)
+
+⚡ Problem-Solving Patterns
+
+"Two Pointers" (https://img.shields.io/badge/Two_Pointers-DSA-orange?style=for-the-badge)
+"Sliding Window" (https://img.shields.io/badge/Sliding_Window-DSA-orange?style=for-the-badge)
+"Prefix Sum" (https://img.shields.io/badge/Prefix_Sum-DSA-orange?style=for-the-badge)
+"Hashing" (https://img.shields.io/badge/Hashing-DSA-orange?style=for-the-badge)
+"Fast Slow Pointers" (https://img.shields.io/badge/Fast_&_Slow_Pointers-DSA-orange?style=for-the-badge)
+"Kadane Algorithm" (https://img.shields.io/badge/Kadane's_Algorithm-DSA-orange?style=for-the-badge)
+
+🌳 Trees & Advanced Data Structures
+
+"Binary Trees" (https://img.shields.io/badge/Binary_Trees-DSA-blue?style=for-the-badge)
+"BST" (https://img.shields.io/badge/Binary_Search_Trees-DSA-blue?style=for-the-badge)
+"Heaps" (https://img.shields.io/badge/Heaps-DSA-blue?style=for-the-badge)
+"Priority Queue" (https://img.shields.io/badge/Priority_Queue-DSA-blue?style=for-the-badge)
+"Trie" (https://img.shields.io/badge/Trie-DSA-blue?style=for-the-badge)
+"Hash Tables" (https://img.shields.io/badge/Hash_Tables-DSA-blue?style=for-the-badge)
+"Disjoint Set" (https://img.shields.io/badge/Disjoint_Set_Union-DSA-blue?style=for-the-badge)
+
+🔗 Graph Algorithms
+
+"BFS" (https://img.shields.io/badge/BFS-Graph_Algorithm-purple?style=for-the-badge)
+"DFS" (https://img.shields.io/badge/DFS-Graph_Algorithm-purple?style=for-the-badge)
+"Dijkstra" (https://img.shields.io/badge/Dijkstra-Graph_Algorithm-purple?style=for-the-badge)
+"Topological Sort" (https://img.shields.io/badge/Topological_Sort-Graph_Algorithm-purple?style=for-the-badge)
+"Minimum Spanning Tree" (https://img.shields.io/badge/Minimum_Spanning_Tree-Graph_Algorithm-purple?style=for-the-badge)
+"Floyd Warshall" (https://img.shields.io/badge/Floyd_Warshall-Graph_Algorithm-purple?style=for-the-badge)
+
+🚀 Advanced Algorithms
+
+"Recursion" (https://img.shields.io/badge/Recursion-Algorithm-red?style=for-the-badge)
+"Backtracking" (https://img.shields.io/badge/Backtracking-Algorithm-red?style=for-the-badge)
+"Greedy" (https://img.shields.io/badge/Greedy_Algorithms-Algorithm-red?style=for-the-badge)
+"Dynamic Programming" (https://img.shields.io/badge/Dynamic_Programming-Algorithm-red?style=for-the-badge)
+"Divide and Conquer" (https://img.shields.io/badge/Divide_&_Conquer-Algorithm-red?style=for-the-badge)
+"Bit Manipulation" (https://img.shields.io/badge/Bit_Manipulation-Algorithm-red?style=for-the-badge)
+"Memoization" (https://img.shields.io/badge/Memoization-Algorithm-red?style=for-the-badge)
+"Tabulation" (https://img.shields.io/badge/Tabulation-Algorithm-red?style=for-the-badge)
+
+🏆 Competitive Programming
+
+"Problem Solving" (https://img.shields.io/badge/Problem_Solving-DSA-success?style=for-the-badge)
+"Competitive Programming" (https://img.shields.io/badge/Competitive_Programming-DSA-success?style=for-the-badge)
+"LeetCode" (https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge)
+"CodeChef" (https://img.shields.io/badge/CodeChef-Practice-brown?style=for-the-badge)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=krrishkelvekar439-dotcom&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=krrishkelvekar439-dotcom&theme=tokyonight&hide_border=false)<br/>
